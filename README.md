@@ -1,3 +1,2 @@
 # HyperXOS
-0.1 Demo
-0.2 is out
+you are not allowed to see this
